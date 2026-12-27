@@ -1,0 +1,14 @@
+{
+  "name": "twiggy-genie",
+  "private": true,
+  "workspaces": ["server", "web"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "build": "npm run build -w web && npm run typecheck -w server",
+    "start": "npm start -w server",
+    "test": "npm test -w server",
+    "eval": "npm run eval -w server"
+  }
+}
