@@ -135,15 +135,6 @@ Model `gemini-2.5-flash`, 2026-12-26, 25 intents.
 Cost is an estimate from token counts at `PRICE_INPUT_PER_M` / `PRICE_OUTPUT_PER_M` (defaults 0.30 / 2.50 USD, standard `gemini-2.5-flash` pricing).
 Check current Gemini pricing before quoting it.
 
-## Deploy (Render + Neon)
-
-1. Create a free Postgres at [neon.tech](https://neon.tech) and copy the connection string.
-2. Push this folder to a **public** GitHub repo.
-3. On [render.com](https://render.com): New → Blueprint → pick the repo (`render.yaml` is included).
-4. Enter `GEMINI_API_KEY` and `DATABASE_URL`. Tables and data are created on first start.
-5. Run `npm run mcp:check -w server -- https://YOUR-APP.onrender.com`.
-
-Free Render instances sleep when idle, so open the app once before a demo or test run.
 
 ## Choices and limits
 
